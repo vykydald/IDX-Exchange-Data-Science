@@ -103,18 +103,18 @@ Run each notebook from top to bottom, from the folder that contains `assets/`. E
 
 | File or folder | Description |
 |:---|:---|
-| [01_exploration.ipynb](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/01_exploration.ipynb) | Exploratory data analysis of the raw data |
-| [02_preprocessing.ipynb](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/02_preprocessing.ipynb) | Cleaning, feature engineering, time-based train/validation/test split, encoding |
-| [03_baseline_model.ipynb](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/03_baseline_model.ipynb) | Linear regression baseline (no hyperparameter tuning) |
-| [04_model_comparison.ipynb](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/04_model_comparison.ipynb) | Decision Tree and Random Forest, tuned on the validation set |
-| [05_advanced_models.ipynb](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/05_advanced_models.ipynb) | XGBoost, tuned on the validation set |
-| [06_evaluation.ipynb](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/06_evaluation.ipynb) | MAPE and MdAPE beyond R², results by price band |
-| [requirements.txt](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/requirements.txt) | Python packages needed to run the notebooks |
-| [metrics_summary.csv](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/metrics_summary.csv) | Test set metrics for every model |
-| [price_band_metrics_summary.csv](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/price_band_metrics_summary.csv) | Test set MAPE, MdAPE and MAE for every model within each price band |
+| [`01_exploration.ipynb`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/01_exploration.ipynb) | Exploratory data analysis of the raw data |
+| [`02_preprocessing.ipynb`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/02_preprocessing.ipynb) | Cleaning, feature engineering, time-based train/validation/test split, encoding |
+| [`03_baseline_model.ipynb`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/03_baseline_model.ipynb) | Linear regression baseline (no hyperparameter tuning) |
+| [`04_model_comparison.ipynb`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/04_model_comparison.ipynb) | Decision Tree and Random Forest, tuned on the validation set |
+| [`05_advanced_models.ipynb`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/05_advanced_models.ipynb) | XGBoost, tuned on the validation set |
+| [`06_evaluation.ipynb`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/06_evaluation.ipynb) | MAPE and MdAPE beyond R², results by price band |
+| [`requirements.txt`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/requirements.txt) | Python packages needed to run the notebooks |
+| [`metrics_summary.csv`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/metrics_summary.csv) | Test set metrics for every model |
+| [`price_band_metrics_summary.csv`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/price_band_metrics_summary.csv) | Test set MAPE, MdAPE and MAE for every model within each price band |
 | assets/ | Raw inputs (you add these) and the preprocessed CSV files (created) |
-| [model_predictions/](https://github.com/vykydald/IDX-Exchange-Data-Science/tree/main/model_predictions) | Test set predictions of each model (`ClosePrice` and `Prediction`) |
-| [model_results/](https://github.com/vykydald/IDX-Exchange-Data-Science/tree/main/model_results) | Training, validation and test metrics of each model |
+| [`model_predictions/`](https://github.com/vykydald/IDX-Exchange-Data-Science/tree/main/model_predictions) | Test set predictions of each model (`ClosePrice` and `Prediction`) |
+| [`model_results/`](https://github.com/vykydald/IDX-Exchange-Data-Science/tree/main/model_results) | Training, validation and test metrics of each model |
 
 ## Data
 
