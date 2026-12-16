@@ -112,7 +112,7 @@ Run each notebook from top to bottom, from the folder that contains `assets/`. E
 | [`requirements.txt`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/requirements.txt) | Python packages needed to run the notebooks |
 | [`metrics_summary.csv`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/metrics_summary.csv) | Test set metrics for every model |
 | [`price_band_metrics_summary.csv`](https://github.com/vykydald/IDX-Exchange-Data-Science/blob/main/price_band_metrics_summary.csv) | Test set MAPE, MdAPE and MAE for every model within each price band |
-| assets/ | Raw inputs (you add these) and the preprocessed CSV files (created) |
+| `assets/` | Raw inputs (you add these) and the preprocessed CSV files (created) |
 | [`model_predictions/`](https://github.com/vykydald/IDX-Exchange-Data-Science/tree/main/model_predictions) | Test set predictions of each model (`ClosePrice` and `Prediction`) |
 | [`model_results/`](https://github.com/vykydald/IDX-Exchange-Data-Science/tree/main/model_results) | Training, validation and test metrics of each model |
 
